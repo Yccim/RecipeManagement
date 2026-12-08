@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 fd5cefdd0866a4b56a78ed1d9324b23863b6dd64 dorik <student@example.com> 1796731472 +0800	commit (initial): Import completed Part A recipe manager (five collections) with supplied menu, loader, models and tests
+fd5cefdd0866a4b56a78ed1d9324b23863b6dd64 1d20c64929891b4f231a326d28a008817b88bd23 dorik <student@example.com> 1796731479 +0800	commit: Implement Part B: LINQ title and ingredient search, highest-protein report and saved-recipe HashSet collection
+1d20c64929891b4f231a326d28a008817b88bd23 ffc3e27606dc5c8aa2342f4c2296e2abc6fe6c0f dorik <student@example.com> 1796731484 +0800	commit: Add Part B tests: searches, protein report, saved-recipe behaviour and an integrated Part A+B workflow
+ffc3e27606dc5c8aa2342f4c2296e2abc6fe6c0f 406aa243bd5b1f5d1f505be4a9156f2320a12f62 dorik <student@example.com> 1796731485 +0800	commit: Complete Design.md explanation, README build instructions and .gitignore
